@@ -34,4 +34,4 @@ Away from the keyboard, you'll usually find me hiking, running, behind a camera 
 
 ---
 
-> Build with intention. Explore with curiosity. Keep getting better.
+> Every person lives two lives, and the second begins when they realize they only have one.
