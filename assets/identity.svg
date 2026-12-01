@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="350" viewBox="0 0 780 350" role="img" aria-labelledby="title desc">
+<title id="title">08XI / work</title><desc id="desc">Professional profile: role: Tech Lead · Full Stack Developer; current: Notum Technologies · team of 5; experience: 6 years · React / Next.js / TypeScript; previous: Carvago · ZPC Group; frontend: React · Next.js · TypeScript · Jotai; platform: Strapi · Headless CMS · SQL; ai: Claude · RAG · Agent orchestration; testing: Playwright · Jest · Cypress · Storybook; focus: Architecture · Performance · Leadership</desc>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#8ca69a" opacity=".15"/></pattern></defs>
+<rect x=".5" y=".5" width="779" height="349" rx="13" fill="#141c1a" stroke="#35453d"/><path d="M1 42H779" stroke="#35453d"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<circle cx="21" cy="21" r="4" fill="#b87567"/><circle cx="35" cy="21" r="4" fill="#c4a56e"/><circle cx="49" cy="21" r="4" fill="#84a98c"/>
+
+<rect x="20" y="60" width="276" height="270" rx="7" fill="url(#dots)"/>
+
+<g transform="translate(34.4 171) scale(.48)" fill="#e2e9e3" aria-label="Mirec logo">
+      <path fill-rule="evenodd" d="M0,0H100V100H0ZM17,17V39H83V17ZM17,61V83H83V61Z"/>
+      <path fill="#F4C84C" d="M17,39H83V61H17Z"/>
+      <g transform="translate(130 0)">
+        <path fill-rule="evenodd" d="M0,100L0,0L23.88,0L50,42.86L76.12,0L100,0L100,100L78,100L78,39.19L50,85.14L22,39.19L22,100Z"/>
+        <path fill-rule="evenodd" transform="translate(116 0)" d="M0,0H22V100H0Z"/>
+        <path fill-rule="evenodd" transform="translate(154 0)" d="M0,0H44A32,32 0 0 1 58.01,60.77L83,99.92L83,100L56.95,100L33.97,64L22,64L22,100L0,100ZM22,22H44A10,10 0 0 1 44,42H22Z"/>
+        <g transform="translate(245 0)">
+          <path fill="#F4C84C" d="M0,0H58V20H0Z"/>
+          <path d="M0,40H58V60H0ZM0,80H58V100H0Z"/>
+        </g>
+        <path fill-rule="evenodd" transform="translate(312 0)" d="M73,3.99A51,51 0 1 0 73,96.01L73,68.89A29,29 0 1 1 73,31.11Z"/>
+      </g>
+    </g>
+
+<path d="M313 62V330" stroke="#35453d"/><text x="336" y="78" font-size="13" font-weight="bold" fill="#F4C84C">$ whoami --work</text>
+<text x="336" y="105" font-size="12" fill="#a2b1a7">role</text><text x="430" y="105" font-size="12" fill="#e2e9e3">Tech Lead · Full Stack Developer</text>
+<text x="336" y="129" font-size="12" fill="#a2b1a7">current</text><text x="430" y="129" font-size="12" fill="#e2e9e3">Notum Technologies · team of 5</text>
+<text x="336" y="153" font-size="12" fill="#a2b1a7">experience</text><text x="430" y="153" font-size="12" fill="#e2e9e3">6 years · React / Next.js / TypeScript</text>
+<text x="336" y="177" font-size="12" fill="#a2b1a7">previous</text><text x="430" y="177" font-size="12" fill="#e2e9e3">Carvago · ZPC Group</text>
+<text x="336" y="201" font-size="12" fill="#a2b1a7">frontend</text><text x="430" y="201" font-size="12" fill="#e2e9e3">React · Next.js · TypeScript · Jotai</text>
+<text x="336" y="225" font-size="12" fill="#a2b1a7">platform</text><text x="430" y="225" font-size="12" fill="#e2e9e3">Strapi · Headless CMS · SQL</text>
+<text x="336" y="249" font-size="12" fill="#a2b1a7">ai</text><text x="430" y="249" font-size="12" fill="#e2e9e3">Claude · RAG · Agent orchestration</text>
+<text x="336" y="273" font-size="12" fill="#a2b1a7">testing</text><text x="430" y="273" font-size="12" fill="#e2e9e3">Playwright · Jest · Cypress · Storybook</text>
+<text x="336" y="297" font-size="12" fill="#a2b1a7">focus</text><text x="430" y="297" font-size="12" fill="#e2e9e3">Architecture · Performance · Leadership</text>
+<text x="336" y="325" font-size="12" fill="#F4C84C">$</text><rect x="351" y="314" width="7" height="13" rx="1" fill="#F4C84C"/></g></svg>
