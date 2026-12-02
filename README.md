@@ -1,4 +1,4 @@
-# Hey, I'm Miro 👋
+# Hey, I'm Mirec 👋
 
 **Tech Lead · Full Stack Developer · Curious by default**
 
